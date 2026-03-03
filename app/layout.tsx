@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "bootstrap/dist/css/bootstrap.min.css";
+
+// 1. ADD THIS IMPORT AT THE TOP
+import ChatBox from "./ChatBox"; 
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -28,6 +32,10 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         {children}
+
+        {/* 2. ADD THE COMPONENT HERE */}
+        <ChatBox />
+        
       </body>
     </html>
   );
