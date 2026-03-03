@@ -4,9 +4,16 @@ import React, { useState, useEffect, useRef } from 'react';
 const HARDCODED_QA = [
   { question: "What services do you offer?", answer: "I specialize in Next.js development, UI/UX design, and AI integrations!" },
   { question: "Are you available for hire?", answer: "Yes! I'm currently open to freelance projects and full-time opportunities." },
-  { question: "How can I contact you?", answer: "You can reach me via email at hello@example.com." },
-];
+  { question: "How can I contact you?", answer: "You can reach me via email at hallamor@kean.edu." },
 
+  { question: "What school does Ryan attend?", answer: "Ryan attends Kean University." },
+  { question: "What is Ryan studying?", answer: "Ryan is studying Computer Science with a focus on Information Systems." },
+  { question: "When does Ryan graduate?", answer: "Ryan is expected to graduate in 2026." },
+  { question: "What courses has Ryan taken?", answer: "Ryan has taken courses such as Operating Systems (CPS-3250), Database Management (CPS-3740), and Web Server Programming (CPS-3500)." },
+  { question: "What technical skills does Ryan have?", answer: "Ryan's technical skills include JavaScript, TypeScript, React, Next.js, Bootstrap, Node.js, Git, GitHub, and Unity 2D development." },
+  { question: "Does Ryan know React or Next.js?", answer: "Yes, Ryan has experience building applications using React and Next.js." },
+  { question: "Does Ryan use GitHub?", answer: "Yes, Ryan uses Git and GitHub for version control and project management." }
+];
 export default function ChatBox() {
   const [isOpen, setIsOpen] = useState(false);
   const [userInput, setUserInput] = useState("");
